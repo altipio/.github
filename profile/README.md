@@ -4,7 +4,7 @@
 
 Stand beside a model runway. Fly a trainer towards yourself and the controls suddenly feel backwards. Rewind a few seconds and try that turn again.
 
-Altipio RC is an open-source model flying simulator for the browser. Fly ten aircraft at the field or take a glider to the ridge. Start with a keyboard or touch controls. A gamepad or USB transmitter can give you two sticks.
+Altipio RC is an open-source model flying simulator for the browser. Fly twelve aircraft at the field or take a glider to the ridge. Start with a keyboard or touch controls. A gamepad or USB transmitter can give you two sticks.
 
 [![Altipio RC in flight](https://raw.githubusercontent.com/altipio/altipio-rc/main/docs/circuit.jpg)](https://altipio.github.io/altipio-rc/#demo)
 
